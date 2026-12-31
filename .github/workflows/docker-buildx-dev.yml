@@ -1,9 +1,6 @@
 name: docker-buildx-dev
 
-on:
-  push:
-    branches: dev
-
+on: workflow_dispatch
 jobs:
   multi-arch-dev:
     runs-on: ubuntu-latest
